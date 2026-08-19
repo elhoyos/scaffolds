@@ -1,0 +1,24 @@
+# Virtual environments
+.venv
+venv/
+
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checkers
+.mypy_cache/
+.ruff_cache/
+
+# Environment / secrets
+.env
+
+# Editor / OS cruft
+.vscode/
+.DS_Store
