@@ -1,0 +1,16 @@
+[project]
+name = "myapp"
+version = "0.1.0"
+requires-python = ">=3.9"
+
+[project.scripts]
+myapp = "myapp.cli:main"   # gets a `myapp` command on PATH after pip install, not just `python -m myapp`
+
+[build-system]
+requires = ["setuptools>=61"]   # deps for `pip` or `uv` to build the package, not runtime
+build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+]

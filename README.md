@@ -1,0 +1,1 @@
+Repository of project scaffolding for different apps and languages.
